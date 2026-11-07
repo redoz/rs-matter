@@ -363,6 +363,9 @@ pub enum ErrorCode {
     NocInvalidAdminSubject,
     /// The operation was cancelled by its caller.
     Cancelled,
+    /// A device answered an `AddNOC` / `UpdateNOC` with `InvalidNodeOpId`:
+    /// the NOC's node id is not a valid operational node id.
+    NocInvalidNodeOpId,
     Failure,
     // Certification Declaration errors
     CdInvalidFormat,
